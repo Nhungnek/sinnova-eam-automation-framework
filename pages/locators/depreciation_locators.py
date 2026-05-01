@@ -1,0 +1,9 @@
+# Depreciation Link
+DEPRECIATION_LINK = "http://192.168.5.11/eam/eam_06_12/lthietbikh/list"
+SEARCH_BUTTON = "//*[@id='btnSearch']"
+TIME_COMBOBOX = "//*[@id='Kybaocao']"
+CHOICE_BUTTON = "//*[@id='btnAddtk']"
+EXPAND_BUTTON = "//*[@id='btnExpand_wrapper']/button[2]"
+TINH_KHAU_HAO_BUTTON = "//*[@id='btnExpand1']"
+CREATEQUICK_BUTTON = "//*[@id='btnCreatequick_wrapper']/button[2]"
+ACCOUNTING_BUTTON = "//*[@id='btnCreatequick1']"

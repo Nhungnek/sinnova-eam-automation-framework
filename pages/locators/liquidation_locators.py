@@ -1,0 +1,21 @@
+# Liquidation Link
+LIQUIDATION_LINK = "http://192.168.5.11/eam/eam_06_10/lthietbitl/list"
+LIQUIDATION_ADD_BUTTON = "//*[@id='btnAdd']"
+NGAYTL_COMBOBOX = "//*[@id='Ntn_hoanthanh']"
+HOIDONG_INPUT = "//input[@id='Hoidong']"
+LYDO_COMBOBOX = "//*[@name='Ma_lydotanggiam_input']"
+FIRST_REASON = "//*[@id='Ma_lydotanggiam_listbox']/li[1]"
+HIENTRANG_COMBOBOX = "//input[@name='Ma_hientrang_input']"
+LIQUIDATION_FIRST_STATUS = "//*[@id='Ma_hientrang_listbox']/li[1]"
+LOAITIEN_COMBOBOX = "//*[@id='Ma_loaitien']"
+LIQUIDATION_SAVE_BUTTON = "//*[@id='btnSaveclose']"
+LIQUIDATION_REQUEST_ID = "//input[@id='So_qd']"
+FIRST_LIQUIDATION_REQUESTED_ID = "//td[@id='grid_active_cell']"
+
+# Asset Tab
+ASSET_TAB_BUTTON = "//*[@id='titleTab1']"
+ADD_ASSET_BUTTON = "//*[@id='btnAddc']"
+ADD_ASSET_INPUT = "//*[@id='Ten_thietbi']"
+LYDO_TAISAN_COMBOBOX = "//*[@id='Ma_lydotanggiam']"
+SAVE_ASSET_BUTTON = "//*[@id='btnSaveclose']"
+CLOSE_ASSET_BUTTON = "//span[@class='k-sprite fa fa-power-off k-button-icon']"

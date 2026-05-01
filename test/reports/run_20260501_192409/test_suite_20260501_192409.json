@@ -1,0 +1,45 @@
+{
+  "test_suite": {
+    "start_time": "2026-05-01T19:24:09.318941",
+    "end_time": "2026-05-01T19:26:22.935306",
+    "duration_seconds": 133.616365,
+    "total_tests": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "test_results": [
+    {
+      "test_name": "test_add_asset",
+      "status": "PASS",
+      "timestamp": "2026-05-01T19:24:46.342624",
+      "error_message": "",
+      "details": "",
+      "steps": []
+    },
+    {
+      "test_name": "test_allocate_equipment",
+      "status": "PASS",
+      "timestamp": "2026-05-01T19:25:22.048988",
+      "error_message": "",
+      "details": "",
+      "steps": []
+    },
+    {
+      "test_name": "test_inventory",
+      "status": "PASS",
+      "timestamp": "2026-05-01T19:25:51.238631",
+      "error_message": "",
+      "details": "",
+      "steps": []
+    },
+    {
+      "test_name": "test_liquidation",
+      "status": "PASS",
+      "timestamp": "2026-05-01T19:26:20.725688",
+      "error_message": "",
+      "details": "",
+      "steps": []
+    }
+  ]
+}

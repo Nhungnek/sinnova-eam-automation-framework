@@ -1,0 +1,32 @@
+[2026-05-01 19:24:09] Test suite started
+[2026-05-01 19:24:09] Suite setup executed
+[2026-05-01 19:24:09] Starting test: test_add_asset
+[2026-05-01 19:24:09] Setup begin for test: test_add_asset
+[2026-05-01 19:24:20] Setup complete for test: test_add_asset
+[2026-05-01 19:24:20] Executing test method: test_add_asset
+[2026-05-01 19:24:46] Test passed: test_add_asset
+[2026-05-01 19:24:46] Teardown begin for test: test_add_asset
+[2026-05-01 19:24:48] Teardown complete for test: test_add_asset
+[2026-05-01 19:24:48] Starting test: test_allocate_equipment
+[2026-05-01 19:24:48] Setup begin for test: test_allocate_equipment
+[2026-05-01 19:24:58] Setup complete for test: test_allocate_equipment
+[2026-05-01 19:24:58] Executing test method: test_allocate_equipment
+[2026-05-01 19:25:22] Test passed: test_allocate_equipment
+[2026-05-01 19:25:22] Teardown begin for test: test_allocate_equipment
+[2026-05-01 19:25:24] Teardown complete for test: test_allocate_equipment
+[2026-05-01 19:25:24] Starting test: test_inventory
+[2026-05-01 19:25:24] Setup begin for test: test_inventory
+[2026-05-01 19:25:35] Setup complete for test: test_inventory
+[2026-05-01 19:25:35] Executing test method: test_inventory
+[2026-05-01 19:25:51] Test passed: test_inventory
+[2026-05-01 19:25:51] Teardown begin for test: test_inventory
+[2026-05-01 19:25:53] Teardown complete for test: test_inventory
+[2026-05-01 19:25:53] Starting test: test_liquidation
+[2026-05-01 19:25:53] Setup begin for test: test_liquidation
+[2026-05-01 19:26:03] Setup complete for test: test_liquidation
+[2026-05-01 19:26:03] Executing test method: test_liquidation
+[2026-05-01 19:26:20] Test passed: test_liquidation
+[2026-05-01 19:26:20] Teardown begin for test: test_liquidation
+[2026-05-01 19:26:22] Teardown complete for test: test_liquidation
+[2026-05-01 19:26:22] Suite teardown executed
+[2026-05-01 19:26:22] Test suite ended

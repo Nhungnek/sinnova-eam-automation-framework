@@ -1,0 +1,1 @@
+cd c:\KLTN\KLTN_project\test ; python -u run_test.py --test test_add_asset -v
